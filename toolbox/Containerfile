@@ -94,6 +94,7 @@ pwgen
 restic
 socat
 sqlite
+yq
 
 # CoreOS tools
 butane
